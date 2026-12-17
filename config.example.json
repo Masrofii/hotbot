@@ -1,0 +1,92 @@
+{
+  "general": {
+    "threads": 25,
+    "timeout": 25,
+    "retries": 3,
+    "retry_backoff": 1.5,
+    "delay_min": 0.15,
+    "delay_max": 0.6,
+    "update_interval": 2.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "accept_language": "en-US,en;q=0.9",
+    "verify_ssl": false,
+    "impersonate": "chrome124",
+    "output_dir": "results",
+    "hits_file": "hits.txt",
+    "save_json": true,
+    "resume": true,
+    "stop_on_proxy_dead": false,
+    "max_errors_before_stop": 0
+  },
+  "proxy": {
+    "enabled": false,
+    "file": "",
+    "sources": [
+      "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+      "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
+      "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies_anonymous/http.txt",
+      "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt",
+      "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all"
+    ],
+    "validate": true,
+    "test_url": "https://httpbin.org/ip",
+    "validate_timeout": 10,
+    "pool_limit": 400,
+    "min_pool": 3,
+    "refresh_gap": 120,
+    "dead_cooldown": 90,
+    "rotate_every": 1
+  },
+  "captcha": {
+    "provider": "",
+    "api_key": "",
+    "service": "",
+    "retries": 2,
+    "timeout": 180
+  },
+  "notify": {
+    "discord_webhook": "",
+    "discord_username": "Syntex Checker",
+    "discord_avatar": "",
+    "telegram_token": "",
+    "telegram_chat": "",
+    "min_status": "HIT",
+    "batch": 5
+  },
+  "bot": {
+    "token": "",
+    "owner_id": 0,
+    "allowed_users": [],
+    "threads": 25,
+    "max_file_mb": 50,
+    "results_dir": "results"
+  },
+  "modules": {
+    "account": {},
+    "orders": {
+      "period": "Past_Year"
+    },
+    "balance": {},
+    "rewards": {},
+    "minecraft": {},
+    "xbox": {},
+    "xboxcodes": {
+      "period": "Past_Year",
+      "validate": false
+    },
+    "nitro": {},
+    "gift": {
+      "product_id": "",
+      "target_email": "",
+      "quantity": 1,
+      "message": "Enjoy!"
+    },
+    "redeem": {
+      "code": ""
+    },
+    "ban": {},
+    "inbox": {
+      "limit": 5
+    }
+  }
+}

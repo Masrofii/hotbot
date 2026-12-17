@@ -1,0 +1,5 @@
+# HTTP (curl_cffi gives a real Chrome TLS fingerprint — Microsoft blocks plain requests)
+curl_cffi>=0.7.0
+requests>=2.31.0
+# Optional: local captcha solving fallback
+# ddddocr>=1.4.11
