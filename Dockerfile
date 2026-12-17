@@ -15,5 +15,5 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the entire project
 COPY . .
 
-# Run the bot
-CMD ["python", "-u", "-m", "syntex.frontends.bot"]
+# Run the bot (long-poll Telegram Bot API, no HTTP port needed)
+CMD ["python", "-u", "main.py", "bot"]
